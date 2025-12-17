@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ryadbrise | Vitrages à domicile (Île-de-France)</title>
+  <meta name="description" content="Ryadbrise : remplacement pare-brise et vitrages à domicile. Intervention Île-de-France et plus. Sélectionne ton vitrage, choisis un créneau, puis confirme sur WhatsApp." />
+  <meta name="theme-color" content="#0b0b10" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <div class="brand">
+        <div class="logo">RB</div>
+        <div>
+          <div class="brand-name">Ryadbrise</div>
+          <div class="brand-sub">Déplacement uniquement • Île-de-France & +</div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <a class="chip" href="#zones">Carte</a>
+        <a class="chip" href="#rdv">RDV</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="container hero card reveal">
+      <div class="hero-stack">
+        <h1>Changement de pare-brise & vitrages — <span class="accent">à domicile</span></h1>
+        <p class="muted">
+          <span class="accent">1)</span> Tu sélectionnes le vitrage •
+          <span class="accent">2)</span> tu choisis un créneau •
+          <span class="accent">3)</span> tu confirmes sur WhatsApp.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-wa" id="ctaTop">📲 Réserver sur WhatsApp</button>
+          <a class="btn btn-ghost" href="#selecteur">Choisir mon vitrage</a>
+        </div>
+
+        <div class="banner">
+          <div class="banner-dot"></div>
+          <div class="banner-text">
+            Intervention <b>Île-de-France</b> et plus — indique ton adresse, on confirme le déplacement sur WhatsApp.
+          </div>
+        </div>
+
+        <div class="badge-row">
+          <div class="badge">✅ Déplacement uniquement</div>
+          <div class="badge">✅ Île-de-France & +</div>
+          <div class="badge">✅ RDV WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTOR -->
+    <section id="selecteur" class="container card reveal">
+      <div class="section-title">
+        <h2>1) Sélectionne ton vitrage</h2>
+        <div class="pill" id="selectedGlassPill">Vitrage : Pare-brise avant</div>
+      </div>
+
+      <div class="selector">
+        <div class="panel card-lite">
+          <div class="panel-title">Côté (pour vitres latérales)</div>
+          <div class="segmented" role="tablist" aria-label="Côté">
+            <button class="seg active" id="segLeft" type="button">Gauche</button>
+            <button class="seg" id="segRight" type="button">Droite</button>
+          </div>
+
+          <div class="muted small" style="margin-top:10px">
+            Le côté s’applique à : <b>Vitre avant / Vitre arrière / Custode</b>.
+          </div>
+        </div>
+
+        <div class="glass-grid" aria-label="Sélection vitrage">
+          <!-- Each card is clickable -->
+          <button class="glass-card" data-glass="Pare-brise avant" type="button">
+            <div class="icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M16 10h32l6 10v22l-8 12H18L10 42V20z" class="iStroke"/>
+                <path d="M20 16h24l4 7v14l-5 8H21l-5-8V23z" class="iFill"/>
+              </svg>
+            </div>
+            <div class="label">Pare-brise avant</div>
+          </button>
+
+          <button class="glass-card" data-glass="Lunette arrière" type="button">
+            <div class="icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M16 10h32l6 10v22l-8 12H18L10 42V20z" class="iStroke"/>
+                <path d="M22 20h20l3 5v10l-4 7H23l-4-7V25z" class="iFill"/>
+                <path d="M22 18h20" class="iStroke2"/>
+              </svg>
+            </div>
+            <div class="label">Lunette arrière</div>
+          </button>
+
+          <button class="glass-card side-only" data-glass-kind="Vitre avant" type="button">
+            <div class="icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M12 18h26l6 8v20l-6 6H12z" class="iStroke"/>
+                <path d="M16 24h18l3 4v14l-3 3H16z" class="iFill"/>
+              </svg>
+            </div>
+            <div class="label"><span class="sideTag" data-side-tag>Gauche</span> Vitre avant</div>
+          </button>
+
+          <button class="glass-card side-only" data-glass-kind="Vitre arrière" type="button">
+            <div class="icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M18 16h28l6 8v22l-7 6H18z" class="iStroke"/>
+                <path d="M22 22h18l3 4v16l-3 3H22z" class="iFill"/>
+              </svg>
+            </div>
+            <div class="label"><span class="sideTag" data-side-tag>Gauche</span> Vitre arrière</div>
+          </button>
+
+          <button class="glass-card side-only" data-glass-kind="Custode" type="button">
+            <div class="icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M18 18h24l8 10v18l-10 8H18z" class="iStroke"/>
+                <path d="M24 26h12l4 4v10l-5 4H24z" class="iFill"/>
+              </svg>
+            </div>
+            <div class="label"><span class="sideTag" data-side-tag>Gauche</span> Custode</div>
+          </button>
+        </div>
+
+        <div class="muted small" style="margin-top:10px">
+          Astuce : si tu ne sais pas, choisis le plus proche et précise en note.
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP ONLY -->
+    <section id="zones" class="container card reveal">
+      <div class="section-title">
+        <h2>Zone d’intervention</h2>
+        <p class="muted">Déplacement uniquement — Île-de-France et plus (selon distance).</p>
+      </div>
+
+      <div class="map card-lite">
+        <div class="muted small">📍 Carte Île-de-France</div>
+        <div class="map-frame">
+          <iframe
+            title="Carte Île-de-France"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=%C3%8Ele-de-France&z=9&output=embed">
+          </iframe>
+        </div>
+        <div class="muted small" style="margin-top:10px">
+          Indique <b>ton adresse</b> dans la demande, on confirme le déplacement sur WhatsApp.
+        </div>
+      </div>
+    </section>
+
+    <!-- RDV -->
+    <section id="rdv" class="container card reveal">
+      <div class="section-title">
+        <h2>2) Rendez-vous</h2>
+        <p class="muted">Le message WhatsApp se prépare automatiquement.</p>
+      </div>
+
+      <form class="form" onsubmit="return false;">
+        <div class="grid2">
+          <div class="field">
+            <label>Nom</label>
+            <input id="name" placeholder="Ex: Julien" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label>Téléphone (obligatoire)</label>
+            <input id="phone" placeholder="06..." inputmode="tel" autocomplete="tel" />
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Adresse / Ville d’intervention (obligatoire)</label>
+            <input id="address" placeholder="Ex: 12 rue ..., Boulogne (92100)" autocomplete="street-address" />
+          </div>
+          <div class="field">
+            <label>Date souhaitée</label>
+            <input id="date" type="date" />
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Créneau</label>
+            <select id="slot">
+              <option value="">—</option>
+              <option>Matin</option>
+              <option>Midi</option>
+              <option>Soir</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Assurance</label>
+            <select id="insurance">
+              <option value="">—</option>
+              <option>Oui</option>
+              <option>Non</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Marque / Modèle</label>
+            <input id="car" placeholder="Ex: Peugeot 208" />
+          </div>
+          <div class="field">
+            <label>Immatriculation (optionnel)</label>
+            <input id="plate" placeholder="Ex: AB-123-CD" autocapitalize="characters" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Notes (caméra ADAS, capteur pluie, etc.)</label>
+          <textarea id="notes" rows="3" placeholder="Ex: caméra ADAS / capteur pluie..."></textarea>
+        </div>
+
+        <div class="attachments">
+          <div class="attachments-title">📎 Pièces à joindre dans WhatsApp</div>
+          <div class="muted small">
+            Attestation d’assurance + Carte grise.
+            <span class="muted2">(WhatsApp ne peut pas joindre automatiquement les fichiers via un lien.)</span>
+          </div>
+
+          <div class="file-row">
+            <label class="file">
+              <input id="files" type="file" multiple />
+              <span>Choisir des fichiers (optionnel)</span>
+            </label>
+            <div class="file-names" id="fileNames">Aucun fichier sélectionné</div>
+          </div>
+        </div>
+
+        <button class="btn btn-wa btn-full" id="ctaForm">📲 Envoyer sur WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Sticky bottom CTA (mobile) -->
+  <footer class="bottombar">
+    <div class="container bottom-row">
+      <div class="bottom-left">
+        <div class="small muted">Vitrage sélectionné</div>
+        <div class="bottom-glass" id="bottomGlass">Pare-brise avant</div>
+      </div>
+      <button class="btn btn-wa btn-small" id="ctaBottom">WhatsApp</button>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
